@@ -1,0 +1,5 @@
+guilds:
+  - name: "My Favorite Community"
+    id: "123456789012345678"
+  - name: "Development Server"
+    id: "876543210987654321"
